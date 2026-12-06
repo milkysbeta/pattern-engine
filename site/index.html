@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MONO — a generative black &amp; white pattern instrument</title>
+<meta name="description" content="MONO is a real-time WebGL pattern instrument: fourteen black and white pattern families that morph into each other, with SVG export for 3D printing, laser and plotter.">
+<meta property="og:title" content="MONO — pattern instrument">
+<meta property="og:description" content="Fourteen black and white pattern families that melt into each other in real time. Runs in the browser.">
+<meta property="og:image" content="img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="app/assets/mono.png">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+
+<header class="hero">
+  <iframe src="app/?embed&amp;t=11" title="MONO running live" tabindex="-1" aria-hidden="true"></iframe>
+  <div class="heroBar">
+    <h1>MONO</h1>
+    <p>A generative black &amp; white pattern instrument. Everything you see above is running live in your browser.</p>
+    <nav>
+      <a class="btn solid" href="app/">Open the instrument</a>
+      <a class="btn" href="{{REPO}}">Source on GitHub</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="intro">
+    <h2>Fields, not pictures</h2>
+    <p>Every pattern in MONO is a continuous mathematical field evaluated per pixel on the GPU. A morph blends the
+      <em>fields</em> before the black/white threshold, region by region, so honeycombs melt into hemp-leaf stars and
+      reaction-diffusion coral without ever crossfading to grey. Symmetry comes from the geometry itself, so shapes
+      are never sliced by mirror folds.</p>
+  </section>
+
+  <section class="gallery" aria-label="Looks">
+    <figure><img src="img/hex-bloom.webp" alt="" loading="lazy"><figcaption>Hex bloom</figcaption></figure>
+    <figure><img src="img/tube-mandala.webp" alt="" loading="lazy"><figcaption>Tube mandala</figcaption></figure>
+    <figure><img src="img/bloom-mandala.webp" alt="" loading="lazy"><figcaption>Bloom mandala</figcaption></figure>
+    <figure><img src="img/asanoha.webp" alt="" loading="lazy"><figcaption>Asanoha</figcaption></figure>
+    <figure><img src="img/petal-tunnel.webp" alt="" loading="lazy"><figcaption>Petal tunnel</figcaption></figure>
+    <figure><img src="img/coral-growth.webp" alt="" loading="lazy"><figcaption>Coral growth</figcaption></figure>
+    <figure><img src="img/kaleido-fold.webp" alt="" loading="lazy"><figcaption>Kaleido fold</figcaption></figure>
+    <figure><img src="img/meander.webp" alt="" loading="lazy"><figcaption>Meander</figcaption></figure>
+    <figure><img src="img/hive-gradient.webp" alt="" loading="lazy"><figcaption>Hive gradient</figcaption></figure>
+    <figure><img src="img/tripod-net.webp" alt="" loading="lazy"><figcaption>Tripod net</figcaption></figure>
+    <figure><img src="img/mycelium.webp" alt="" loading="lazy"><figcaption>Mycelium</figcaption></figure>
+    <figure><img src="img/vortex-fall.webp" alt="" loading="lazy"><figcaption>Vortex fall</figcaption></figure>
+  </section>
+
+  <section class="features">
+    <div>
+      <h3>14 pattern families</h3>
+      <p>Halftone, vortex, meander, iso cubes, Turing, fungus, petals, hive, asanoha, tripod, orb,
+        live Gray-Scott coral, perspective tubes, and your own drawings. 27 built-in looks.</p>
+    </div>
+    <div>
+      <h3>Endless motion</h3>
+      <p>Auto-cycle deals the looks from a shuffled deck and morphs between them. Quasi-periodic wander and LFOs
+        mean it never loops. Made for gallery walls and music videos.</p>
+    </div>
+    <div>
+      <h3>Vector export</h3>
+      <p>SVG export traces the exact pattern into bezier outlines. Seamless tiles drop straight into 3D printing,
+        laser cutting and pen plotters.</p>
+    </div>
+    <div>
+      <h3>Your image, your art</h3>
+      <p>Load a photo or the webcam and it drives dot size like a print halftone. Load a black &amp; white drawing and
+        it becomes a pattern that melts into all the others.</p>
+    </div>
+    <div>
+      <h3>Film finish</h3>
+      <p>Grain from a real noise loop, lens blur, tilt-shift, 4× supersampled edges. PNG stills up to 4× and
+        WebM recording.</p>
+    </div>
+    <div>
+      <h3>No install</h3>
+      <p>One HTML page and WebGL2. No framework, no build step, no dependencies. Works in any modern desktop browser.</p>
+    </div>
+  </section>
+
+  <section class="keys">
+    <h2>Playing it</h2>
+    <dl>
+      <div><dt>H</dt><dd>show / hide panel</dd></div>
+      <div><dt>N</dt><dd>next look</dd></div>
+      <div><dt>R</dt><dd>random everything</dd></div>
+      <div><dt>F</dt><dd>fullscreen</dd></div>
+      <div><dt>S</dt><dd>save PNG</dd></div>
+    </dl>
+    <p class="dim">Turn on <b>auto cycle</b> in the panel to leave it running unattended.</p>
+  </section>
+
+  <section class="run">
+    <h2>Run it yourself</h2>
+    <pre><code>git clone {{REPO}}.git
+cd {{NAME}}
+node server.js        # → http://localhost:8123</code></pre>
+  </section>
+</main>
+
+<footer>
+  <span>MONO pattern engine</span>
+  <a href="{{REPO}}">GitHub</a>
+  <a href="{{LABS}}">labs</a>
+</footer>
+
+</body>
+</html>

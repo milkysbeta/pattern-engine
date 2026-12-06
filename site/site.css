@@ -1,0 +1,56 @@
+:root{--ink:#0a0a0a;--paper:#f4f3f0;--dim:#6b6b6b;--line:#d9d8d4}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:var(--paper);color:var(--ink);font:16px/1.6 "Inter","Segoe UI",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+em{font-style:normal;border-bottom:1px solid var(--ink)}
+
+/* hero: the engine itself, full bleed */
+.hero{position:relative;height:100svh;min-height:560px;background:#fff;overflow:hidden}
+.hero iframe{position:absolute;inset:0;width:100%;height:100%;border:0;pointer-events:none}
+.heroBar{position:absolute;left:0;right:0;bottom:0;padding:28px clamp(20px,5vw,64px) 32px;
+  background:var(--ink);color:#fff;display:grid;grid-template-columns:auto 1fr auto;gap:12px 40px;align-items:center}
+.heroBar h1{font-size:clamp(40px,7vw,88px);font-weight:200;letter-spacing:.42em;line-height:1;margin-right:-.42em}
+.heroBar p{max-width:34em;color:#bdbdbd;font-size:15px}
+.heroBar nav{display:flex;gap:10px;flex-wrap:wrap}
+.btn{display:inline-block;padding:11px 20px;border:1px solid #fff;text-decoration:none;font-size:12px;
+  letter-spacing:.2em;text-transform:uppercase;transition:background .2s,color .2s}
+.btn:hover,.btn.solid{background:#fff;color:var(--ink)}
+.btn.solid:hover{background:transparent;color:#fff}
+
+main{max-width:1240px;margin:0 auto;padding:0 clamp(20px,5vw,64px)}
+section{padding:88px 0;border-bottom:1px solid var(--line)}
+h2{font-size:12px;font-weight:600;letter-spacing:.3em;text-transform:uppercase;margin-bottom:22px}
+h3{font-size:15px;font-weight:600;margin-bottom:8px}
+.intro p{font-size:clamp(19px,2.2vw,26px);line-height:1.5;max-width:30em;font-weight:300}
+
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:3px;padding:3px;background:var(--ink);border:0;margin:0 calc(-1*clamp(20px,5vw,64px))}
+.gallery figure{position:relative;aspect-ratio:1;overflow:hidden;background:#fff}
+.gallery img{width:100%;height:100%;object-fit:cover;display:block;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.gallery figure:hover img{transform:scale(1.08)}
+.gallery figcaption{position:absolute;left:0;bottom:0;padding:6px 10px;background:var(--ink);color:#fff;
+  font-size:10px;letter-spacing:.25em;text-transform:uppercase;opacity:0;transition:opacity .3s}
+.gallery figure:hover figcaption{opacity:1}
+
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:48px 56px}
+.features p{color:#3a3a3a;font-size:15px}
+
+.keys dl{display:flex;flex-wrap:wrap;gap:14px 36px;margin-bottom:18px}
+.keys dl div{display:flex;align-items:center;gap:12px}
+.keys dt{width:34px;height:34px;display:grid;place-items:center;border:1px solid var(--ink);font-weight:600;font-size:13px}
+.keys dd{color:#3a3a3a}
+.dim{color:var(--dim)}
+
+.run pre{background:var(--ink);color:#e8e8e8;padding:22px 26px;overflow-x:auto;font:14px/1.7 ui-monospace,"Cascadia Code",Consolas,monospace}
+
+footer{max-width:1240px;margin:0 auto;padding:36px clamp(20px,5vw,64px) 56px;display:flex;gap:28px;
+  font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--dim)}
+footer span{margin-right:auto}
+footer a{text-decoration:none}
+footer a:hover{color:var(--ink)}
+
+@media (max-width:900px){
+  .heroBar{grid-template-columns:1fr}
+  .gallery{grid-template-columns:repeat(2,1fr)}
+  .features{grid-template-columns:1fr 1fr}
+}
+@media (max-width:560px){.features{grid-template-columns:1fr}section{padding:60px 0}}

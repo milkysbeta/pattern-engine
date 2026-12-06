@@ -1,0 +1,9 @@
+# build output
+dist/
+node_modules/
+# dev renders, backups, local launchers
+assets/snaps/
+js/*.backup.js
+*.lnk
+# 38 MB grain master: the repo ships grain-540.mp4 (same look, see app.js)
+assets/grain.mp4

@@ -1,0 +1,13 @@
+{
+  "name": "mono-pattern-engine",
+  "version": "1.10.0",
+  "description": "MONO — generative black & white pattern instrument (WebGL2)",
+  "private": true,
+  "repository": "",
+  "config": { "labs": "" },
+  "scripts": {
+    "start": "node server.js",
+    "build": "node tools/build.mjs",
+    "preview": "node tools/build.mjs && node -e \"process.env.MONO_ROOT='dist';process.env.PORT='8124';require('./server.js')\""
+  }
+}
