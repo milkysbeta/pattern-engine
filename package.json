@@ -3,7 +3,7 @@
   "version": "1.10.0",
   "description": "MONO — generative black & white pattern instrument (WebGL2)",
   "private": true,
-  "repository": "",
+  "repository": "https://github.com/milkysbeta/pattern-engine",
   "config": { "labs": "" },
   "scripts": {
     "start": "node server.js",
