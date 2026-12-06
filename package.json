@@ -1,5 +1,5 @@
 {
-  "name": "mono-pattern-engine",
+  "name": "pattern-engine",
   "version": "1.10.0",
   "description": "MONO — generative black & white pattern instrument (WebGL2)",
   "private": true,
