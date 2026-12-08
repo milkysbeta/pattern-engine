@@ -199,10 +199,24 @@ build uses `assets/grain-540.mp4`, the same grain shown at 2x). No dependencies.
   cycle on their own. `&look=TUBE%20MANDALA` starts on a look, `&t=12` sets
   seconds per look. Handy for iframes and kiosks.
 
+## MIDI control
+
+Panel → **MIDI · external control** (Chrome / Edge / Brave; the browser asks once for MIDI permission).
+
+- **ENABLE MIDI** — connects every MIDI input; hot-plugging works.
+- **LEARN** — click any slider, toggle, dropdown or action button, then move a knob/fader
+  or hit a pad to bind it. Mapped controls show a small `CC20` badge. Esc stops learning.
+- **LEARN MIX** — move your faders one after another; each is bound to the next
+  PATTERN MIX weight (halftone, vortex, meander, …). Made for 8/16-fader controllers.
+- Pads bound to a toggle flip it; pads bound to NEXT LOOK / RANDOM ALL / SAVE PNG fire it.
+- Mappings live in localStorage (`mono.midi.map`), separate from presets.
+- `window.monoControl` — `set(key, value)`, `setNorm(key, 0..1)`, `action("next")`,
+  `midi([status, d1, d2])` — the same entry point for gesture, OSC-over-WebSocket or scripts.
+
 ## Roadmap (v2)
 
 - Audio input: BPM detection + FFT bands mappable to any slider, beat-triggered morphs (separate audio menu)
 - MediaPipe hand/body gesture control
-- MIDI/OSC hardware mapping
+- OSC bridge (MIDI is done — see below; `window.monoControl` is the hook)
 - Per-parameter LFOs / keyframe timeline
 - PNG-sequence export for lossless ProRes masters
