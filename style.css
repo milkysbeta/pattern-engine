@@ -88,3 +88,17 @@ footer{margin-top:18px;color:#3d3d42;font-size:9px;letter-spacing:.15em;text-ali
 
 body.embed #panel,body.embed #toast{display:none}
 body.embed canvas#c{cursor:default}
+
+/* MIDI */
+.midiInfo{display:flex;justify-content:space-between;gap:8px;margin-top:8px;font-size:9px;color:var(--dim);letter-spacing:.05em}
+#midiDev.on{color:#cfc}
+#midiAct{font-variant-numeric:tabular-nums;transition:color .3s}
+#midiAct.hit{color:#fff;transition:none}
+#midiList{display:flex;flex-direction:column;gap:3px;margin-top:6px}
+.midiMap{display:grid;grid-template-columns:70px 1fr auto;align-items:center;gap:6px;font-size:9px;color:var(--txt)}
+.midiMap span:first-child{color:var(--dim)}
+.midiMap button{padding:2px 7px;color:var(--dim)}
+.midiBadge{display:inline-block;margin-left:5px;padding:0 3px;border:1px solid #3a3a40;color:#9a9aa0;font-size:7px;letter-spacing:.05em;vertical-align:1px}
+body.midiLearn #controls .ctl,body.midiLearn [data-midi-act]{cursor:cell;outline:1px dashed #2f2f34;outline-offset:2px}
+body.midiLearn #controls .ctl:hover{outline-color:#666}
+.midiPick,.midiPick.midiPick{outline:1px solid #fff !important;background:#ffffff10}

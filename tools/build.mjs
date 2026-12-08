@@ -9,7 +9,7 @@ const DIST = path.join(ROOT, "dist");
 const pkg = JSON.parse(fs.readFileSync(path.join(ROOT, "package.json"), "utf8"));
 
 // app files that ship (no snaps, backups, dev launchers, or the 38 MB grain master)
-const APP = ["index.html", "style.css", "js/app.js", "js/svgexport.js", "js/mirror-capture.js",
+const APP = ["index.html", "style.css", "js/app.js", "js/svgexport.js", "js/mirror-capture.js", "js/midi.js",
   "assets/mono.png", "assets/mono.ico", "assets/grain-540.mp4", "assets/art/kaleidoscope.png"];
 
 const repo = (process.env.MONO_REPO || pkg.repository || "").replace(/\.git$/, "");
